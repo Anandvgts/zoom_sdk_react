@@ -4,7 +4,7 @@ import ZoomMtgEmbedded from "@zoom/meetingsdk/embedded";
 function App() {
   const client = ZoomMtgEmbedded.createClient();
 
-  const authEndpoint = ""; // http://localhost:4000
+  const authEndpoint = "http://localhost:5173/"; // http://localhost:4000
   const meetingNumber = "";
   const passWord = "";
   const role = 0;

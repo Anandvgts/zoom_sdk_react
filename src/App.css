@@ -4,6 +4,14 @@ main {
   text-align: center;
 }
 
+/* Keep Leave button visible in Flutter WebViews.
+   flutter_inappwebview injects --sai-bottom; env() is the fallback for webview_flutter. */
+#zmmtg-root {
+  padding-top: var(--sai-top, env(safe-area-inset-top, 0px)) !important;
+  padding-bottom: var(--sai-bottom, env(safe-area-inset-bottom, 20px)) !important;
+  box-sizing: border-box !important;
+}
+
 main button {
   margin-top: 20px;
   background-color: #2D8CFF;
